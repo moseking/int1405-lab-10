@@ -1,0 +1,5 @@
+.lab10/
+.venv/
+__pycache__/
+*.py[cod]
+captures/

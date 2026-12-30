@@ -1,0 +1,4 @@
+{"capacity":8,"event":"ready","member":"Client_3","role":"Subscriber"}
+{"blocks":null,"cause":"JOIN","epoch":2,"event":"keys_updated","key_count":4,"leaf":10}
+{"blocks":2,"change":"join","epoch":2,"event":"reply","id":1,"ok":true}
+{"blocks":1,"cause":"JOIN","epoch":3,"event":"keys_updated","key_count":4,"leaf":10}

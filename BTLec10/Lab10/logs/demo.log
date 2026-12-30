@@ -1,0 +1,14 @@
+Lab 10 | Live TCP process demo
+Server PID 20652 at 127.0.0.1:56001 | capacity=8 height=3
+Client PIDs Client_1=408, Client_3=26836, Client_4=3472, Client_7=18128
+Initial live leaves {'Client_1': 8, 'Client_4': 11, 'Client_7': 14}
+JOIN Client_3 epoch=4 blocks=3 (new node, holder)=[[5, 5], [2, 2], [1, 1]]
+Forward secrecy (slide 09, JOIN) | Client_3 probes multicast-3-1.json -> invalid_tag
+LEAVE Client_7 epoch=5 blocks=1 (new node, holder)=[[1, 2]]
+Backward secrecy (slide 09, LEAVE) | Client_7 probes multicast-5-1.json -> invalid_tag
+AES-256-GCM | Client_1, Client_3, Client_4 authenticated multicast-5-1.json
+Epoch replay check | Client_1 probes superseded JOIN -> stale_epoch
+ABAC | Client_1 Publisher at 12:00 -> ALLOW (publisher_in_window)
+ABAC | Client_3 Subscriber at 12:00 -> DENY (publisher_required)
+ABAC | Client_1 Publisher at 07:59 -> DENY (outside_publish_window)
+All demo assertions passed.

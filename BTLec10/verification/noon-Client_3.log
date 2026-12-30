@@ -1,0 +1,9 @@
+{"capacity":8,"event":"ready","member":"Client_3","role":"Subscriber"}
+{"blocks":null,"cause":"JOIN","epoch":4,"event":"keys_updated","key_count":4,"leaf":10}
+{"blocks":3,"change":"join","epoch":4,"event":"reply","id":1,"ok":true}
+{"event":"probe","outcome":"invalid_tag"}
+{"epoch":4,"event":"multicast_received","sender":"Client_1","sequence":1,"size":0}
+{"blocks":1,"cause":"LEAVE","epoch":5,"event":"keys_updated","key_count":4,"leaf":10}
+{"epoch":5,"event":"multicast_received","sender":"Client_1","sequence":1,"size":11}
+{"error":"publisher_required","event":"reply","id":2,"ok":false}
+{"blocks":4,"cause":"LEAVE","epoch":6,"event":"keys_updated","key_count":4,"leaf":10}

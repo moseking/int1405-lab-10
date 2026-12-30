@@ -1,0 +1,72 @@
+2026-12-28T17:48:27+07:00 | Windows-11-10.0.26300-SP0 | Python 3.12.16 | BTLec10\Lab10
+python -B -m unittest discover -s tests -v
+test_invalid_time_rejected (test_abac.ABACTests.test_invalid_time_rejected) ... ok
+test_missing_attributes_deny (test_abac.ABACTests.test_missing_attributes_deny) ... ok
+test_only_group_resource_allowed (test_abac.ABACTests.test_only_group_resource_allowed) ... ok
+test_publisher_0759_denied (test_abac.ABACTests.test_publisher_0759_denied) ... ok
+test_publisher_0800_allowed (test_abac.ABACTests.test_publisher_0800_allowed) ... ok
+test_publisher_1200_allowed (test_abac.ABACTests.test_publisher_1200_allowed) ... ok
+test_publisher_1800_allowed (test_abac.ABACTests.test_publisher_1800_allowed) ... ok
+test_publisher_1801_denied (test_abac.ABACTests.test_publisher_1801_denied) ... ok
+test_subscriber_denied (test_abac.ABACTests.test_subscriber_denied) ... ok
+test_unknown_action_denied (test_abac.ABACTests.test_unknown_action_denied) ... ok
+test_unknown_role_denied (test_abac.ABACTests.test_unknown_role_denied) ... ok
+test_eight_clients (test_full.FullIntegrationTests.test_eight_clients) ... ok
+test_path_changes_and_block_bound (test_full.PathTests.test_path_changes_and_block_bound) ... ok
+test_rejected_transition_preserves_tree (test_full.PathTests.test_rejected_transition_preserves_tree) ... ok
+test_concurrent_join_leave_and_disconnect_keep_one_epoch_order (test_integration.GroupIntegrationTests.test_concurrent_join_leave_and_disconnect_keep_one_epoch_order) ... ok
+test_identity_and_role_cannot_be_self_asserted (test_integration.GroupIntegrationTests.test_identity_and_role_cannot_be_self_asserted) ... ok
+test_live_join_leave_multicast_and_old_epoch (test_integration.GroupIntegrationTests.test_live_join_leave_multicast_and_old_epoch) ... ok
+test_nonmember_cannot_publish_and_rejoin_rotates_keys (test_integration.GroupIntegrationTests.test_nonmember_cannot_publish_and_rejoin_rotates_keys) ... ok
+test_publisher_after_leave_cannot_dispatch (test_integration.GroupIntegrationTests.test_publisher_after_leave_cannot_dispatch) ... ok
+test_server_clock_accepts_both_boundaries_and_denies_after_closing (test_integration.GroupIntegrationTests.test_server_clock_accepts_both_boundaries_and_denies_after_closing) ... ok
+test_server_clock_denies_publisher_before_opening (test_integration.GroupIntegrationTests.test_server_clock_denies_publisher_before_opening) ... ok
+test_tcp_rejects_bad_frame_and_keeps_serving (test_integration.GroupIntegrationTests.test_tcp_rejects_bad_frame_and_keeps_serving) ... ok
+test_wrong_secret_and_duplicate_connected_identity_are_rejected (test_integration.GroupIntegrationTests.test_wrong_secret_and_duplicate_connected_identity_are_rejected) ... ok
+test_first_member_receives_path_and_no_old_blocks (test_join.JoinTests.test_first_member_receives_path_and_no_old_blocks) ... ok
+test_join_blocks_past_messages (test_join.JoinTests.test_join_blocks_past_messages) ... ok
+test_join_rotates_path_and_existing_member_updates (test_join.JoinTests.test_join_rotates_path_and_existing_member_updates) ... ok
+test_duplicate_block_rejected (test_key_manager.KeyManagerTests.test_duplicate_block_rejected) ... ok
+test_enrollment_requires_complete_path (test_key_manager.KeyManagerTests.test_enrollment_requires_complete_path) ... ok
+test_failed_block_generation_does_not_publish_candidate (test_key_manager.KeyManagerTests.test_failed_block_generation_does_not_publish_candidate) ... ok
+test_future_epoch_is_detected (test_key_manager.KeyManagerTests.test_future_epoch_is_detected) ... ok
+test_missing_block_rejected (test_key_manager.KeyManagerTests.test_missing_block_rejected) ... ok
+test_stale_epoch_rejected (test_key_manager.KeyManagerTests.test_stale_epoch_rejected) ... ok
+test_tampered_block_keeps_original_path (test_key_manager.KeyManagerTests.test_tampered_block_keeps_original_path) ... ok
+test_empty_group_drops_root_and_next_join_gets_fresh_key (test_leave.LeaveTests.test_empty_group_drops_root_and_next_join_gets_fresh_key) ... ok
+test_excluded_member_cannot_unwrap_any_leave_block (test_leave.LeaveTests.test_excluded_member_cannot_unwrap_any_leave_block) ... ok
+test_full_binary_tree_sends_two_h_minus_one_blocks (test_leave.LeaveTests.test_full_binary_tree_sends_two_h_minus_one_blocks) ... ok
+test_leave_blocks_future_messages_and_revokes_leaf (test_leave.LeaveTests.test_leave_blocks_future_messages_and_revokes_leaf) ... ok
+test_capacity_16 (test_lkh_tree.TreeTests.test_capacity_16) ... ok
+test_capacity_2 (test_lkh_tree.TreeTests.test_capacity_2) ... ok
+test_capacity_4 (test_lkh_tree.TreeTests.test_capacity_4) ... ok
+test_capacity_8 (test_lkh_tree.TreeTests.test_capacity_8) ... ok
+test_duplicate_and_occupied_slot (test_lkh_tree.TreeTests.test_duplicate_and_occupied_slot) ... ok
+test_invalid_capacity (test_lkh_tree.TreeTests.test_invalid_capacity) ... ok
+test_transition_keeps_original_nodes_and_does_not_export_keys (test_lkh_tree.TreeTests.test_transition_keeps_original_nodes_and_does_not_export_keys) ... ok
+test_unknown_leaf_and_invalid_slot (test_lkh_tree.TreeTests.test_unknown_leaf_and_invalid_slot) ... ok
+test_empty (test_multicast.MulticastTests.test_empty) ... ok
+test_encrypt_decrypt (test_multicast.MulticastTests.test_encrypt_decrypt) ... ok
+test_exhausted_counter_never_wraps (test_multicast.MulticastTests.test_exhausted_counter_never_wraps) ... ok
+test_large (test_multicast.MulticastTests.test_large) ... ok
+test_metadata_is_authenticated (test_multicast.MulticastTests.test_metadata_is_authenticated) ... ok
+test_modified_ciphertext (test_multicast.MulticastTests.test_modified_ciphertext) ... ok
+test_modified_tag (test_multicast.MulticastTests.test_modified_tag) ... ok
+test_nonce_uniqueness_and_epoch_reset (test_multicast.MulticastTests.test_nonce_uniqueness_and_epoch_reset) ... ok
+test_rejects_oversized_payload (test_multicast.MulticastTests.test_rejects_oversized_payload) ... ok
+test_unicode (test_multicast.MulticastTests.test_unicode) ... ok
+test_wrong_key (test_multicast.MulticastTests.test_wrong_key) ... ok
+test_wrong_nonce (test_multicast.MulticastTests.test_wrong_nonce) ... ok
+test_channel_rejects_duplicate_sequence (test_protocol.ProtocolTests.test_channel_rejects_duplicate_sequence) ... ok
+test_disconnect_and_short_frame (test_protocol.ProtocolTests.test_disconnect_and_short_frame) ... ok
+test_idle_poll_is_not_a_disconnect (test_protocol.ProtocolTests.test_idle_poll_is_not_a_disconnect) ... ok
+test_invalid_json_and_duplicate_field (test_protocol.ProtocolTests.test_invalid_json_and_duplicate_field) ... ok
+test_oversized_frame_fails_before_body (test_protocol.ProtocolTests.test_oversized_frame_fails_before_body) ... ok
+test_partial_frame_timeout (test_protocol.ProtocolTests.test_partial_frame_timeout) ... ok
+test_partial_reads_and_two_frames (test_protocol.ProtocolTests.test_partial_reads_and_two_frames) ... ok
+test_partial_write_finishes_full_frame (test_protocol.ProtocolTests.test_partial_write_finishes_full_frame) ... ok
+
+----------------------------------------------------------------------
+Ran 65 tests in 11.231s
+
+OK

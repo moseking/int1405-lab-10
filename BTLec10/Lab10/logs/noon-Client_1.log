@@ -1,0 +1,17 @@
+{"capacity":8,"event":"ready","member":"Client_1","role":"Publisher"}
+{"blocks":null,"cause":"JOIN","epoch":1,"event":"keys_updated","key_count":4,"leaf":8}
+{"blocks":0,"change":"join","epoch":1,"event":"reply","id":1,"ok":true}
+{"blocks":2,"cause":"JOIN","epoch":2,"event":"keys_updated","key_count":4,"leaf":8}
+{"blocks":1,"cause":"JOIN","epoch":3,"event":"keys_updated","key_count":4,"leaf":8}
+{"epoch":3,"event":"reply","height":3,"id":2,"nodes":[{"active":true,"left":2,"member_id":null,"node_id":1,"parent":null,"right":3},{"active":true,"left":4,"member_id":null,"node_id":2,"parent":1,"right":5},{"active":true,"left":6,"member_id":null,"node_id":3,"parent":1,"right":7},{"active":true,"left":8,"member_id":null,"node_id":4,"parent":2,"right":9},{"active":true,"left":10,"member_id":null,"node_id":5,"parent":2,"right":11},{"active":false,"left":12,"member_id":null,"node_id":6,"parent":3,"right":13},{"active":true,"left":14,"member_id":null,"node_id":7,"parent":3,"right":15},{"active":true,"left":null,"member_id":"Client_1","node_id":8,"parent":4,"right":null},{"active":false,"left":null,"member_id":null,"node_id":9,"parent":4,"right":null},{"active":false,"left":null,"member_id":null,"node_id":10,"parent":5,"right":null},{"active":true,"left":null,"member_id":"Client_4","node_id":11,"parent":5,"right":null},{"active":false,"left":null,"member_id":null,"node_id":12,"parent":6,"right":null},{"active":false,"left":null,"member_id":null,"node_id":13,"parent":6,"right":null},{"active":true,"left":null,"member_id":"Client_7","node_id":14,"parent":7,"right":null},{"active":false,"left":null,"member_id":null,"node_id":15,"parent":7,"right":null}],"ok":true}
+{"epoch":3,"event":"multicast_received","sender":"Client_1","sequence":1,"size":15}
+{"epoch":3,"event":"reply","id":3,"ok":true,"sequence":1}
+{"blocks":3,"cause":"JOIN","epoch":4,"event":"keys_updated","key_count":4,"leaf":8}
+{"epoch":4,"event":"multicast_received","sender":"Client_1","sequence":1,"size":0}
+{"epoch":4,"event":"reply","id":4,"ok":true,"sequence":1}
+{"blocks":1,"cause":"LEAVE","epoch":5,"event":"keys_updated","key_count":4,"leaf":8}
+{"epoch":5,"event":"multicast_received","sender":"Client_1","sequence":1,"size":11}
+{"epoch":5,"event":"reply","id":5,"ok":true,"sequence":1}
+{"event":"probe_rekey","outcome":"stale_epoch"}
+{"blocks":4,"cause":"LEAVE","epoch":6,"event":"keys_updated","key_count":4,"leaf":8}
+{"blocks":2,"cause":"LEAVE","epoch":7,"event":"keys_updated","key_count":4,"leaf":8}

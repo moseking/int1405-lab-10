@@ -1,0 +1,6 @@
+{"capacity":8,"event":"ready","member":"Client_1","role":"Publisher"}
+{"blocks":null,"cause":"JOIN","epoch":1,"event":"keys_updated","key_count":4,"leaf":8}
+{"blocks":0,"change":"join","epoch":1,"event":"reply","id":1,"ok":true}
+{"blocks":2,"cause":"JOIN","epoch":2,"event":"keys_updated","key_count":4,"leaf":8}
+{"blocks":1,"cause":"JOIN","epoch":3,"event":"keys_updated","key_count":4,"leaf":8}
+{"error":"outside_publish_window","event":"reply","id":2,"ok":false}

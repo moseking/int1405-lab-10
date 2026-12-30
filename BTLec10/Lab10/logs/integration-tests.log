@@ -1,0 +1,14 @@
+test_concurrent_join_leave_and_disconnect_keep_one_epoch_order (test_integration.GroupIntegrationTests.test_concurrent_join_leave_and_disconnect_keep_one_epoch_order) ... ok
+test_identity_and_role_cannot_be_self_asserted (test_integration.GroupIntegrationTests.test_identity_and_role_cannot_be_self_asserted) ... ok
+test_live_join_leave_multicast_and_old_epoch (test_integration.GroupIntegrationTests.test_live_join_leave_multicast_and_old_epoch) ... ok
+test_nonmember_cannot_publish_and_rejoin_rotates_keys (test_integration.GroupIntegrationTests.test_nonmember_cannot_publish_and_rejoin_rotates_keys) ... ok
+test_publisher_after_leave_cannot_dispatch (test_integration.GroupIntegrationTests.test_publisher_after_leave_cannot_dispatch) ... ok
+test_server_clock_accepts_both_boundaries_and_denies_after_closing (test_integration.GroupIntegrationTests.test_server_clock_accepts_both_boundaries_and_denies_after_closing) ... ok
+test_server_clock_denies_publisher_before_opening (test_integration.GroupIntegrationTests.test_server_clock_denies_publisher_before_opening) ... ok
+test_tcp_rejects_bad_frame_and_keeps_serving (test_integration.GroupIntegrationTests.test_tcp_rejects_bad_frame_and_keeps_serving) ... ok
+test_wrong_secret_and_duplicate_connected_identity_are_rejected (test_integration.GroupIntegrationTests.test_wrong_secret_and_duplicate_connected_identity_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 26.433s
+
+OK

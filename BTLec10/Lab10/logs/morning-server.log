@@ -1,0 +1,17 @@
+{"capacity":8,"clock":"fixed","event":"listening","height":3,"host":"127.0.0.1","port":56012,"time":"07:59"}
+{"event":"authenticated","member":"Client_1","role":"Publisher"}
+{"event":"authenticated","member":"Client_3","role":"Subscriber"}
+{"event":"authenticated","member":"Client_7","role":"Subscriber"}
+{"active":1,"blocks":0,"change":"JOIN","epoch":1,"event":"membership","member":"Client_1","targets":[]}
+{"active":2,"blocks":2,"change":"JOIN","epoch":2,"event":"membership","member":"Client_3","targets":[[2,2],[1,1]]}
+{"active":3,"blocks":1,"change":"JOIN","epoch":3,"event":"membership","member":"Client_7","targets":[[1,1]]}
+{"action":"Publish Multicast","decision":"DENY","event":"abac","reason":"outside_publish_window","resource":"multicast_group","role":"Publisher","subject":"Client_1","time":"07:59"}
+{"event":"connection_closed","member":"Client_7","reason":"receive_failed"}
+{"event":"disconnected","member":"Client_7"}
+{"active":2,"blocks":1,"change":"LEAVE","epoch":4,"event":"membership","member":"Client_7","targets":[[1,2]]}
+{"event":"connection_closed","member":"Client_3","reason":"receive_failed"}
+{"event":"disconnected","member":"Client_3"}
+{"active":1,"blocks":2,"change":"LEAVE","epoch":5,"event":"membership","member":"Client_3","targets":[[2,4],[1,2]]}
+{"event":"connection_closed","member":"Client_1","reason":"receive_failed"}
+{"event":"disconnected","member":"Client_1"}
+{"active":0,"blocks":0,"change":"LEAVE","epoch":6,"event":"membership","member":"Client_1","targets":[]}
