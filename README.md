@@ -1,6 +1,6 @@
 # INT1405 · Chương 10 — Secure Group Multicast & ABAC Policy Simulator
 
-[Bài tập lý thuyết](BTLec10/Lect10_BTLyThuyet.docx) · [Mã nguồn](BTLec10/Lab10/) · [Lab Report](BTLec10/reports/Lecture10_Lab_Report.docx) · [Hướng dẫn chi tiết](BTLec10/README.md) · [Vết demo](BTLec10/verification/eight.log) · [Ảnh chạy](BTLec10/verification/powershell.png)
+[Bài tập lý thuyết](BTLec10/Lect10_BTLyThuyet.docx) · [Mã nguồn](BTLec10/Lab10/) · [Lab Report](BTLec10/reports/Lecture10_Lab_Report.docx) · [Hướng dẫn chi tiết](BTLec10/README.md) · [Vết demo](BTLec10/verification/eight.log) · [Xem 11 ảnh](#minh-chứng-thực-nghiệm)
 
 ## A. Thông tin học phần và sinh viên
 
@@ -56,17 +56,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -B demo.py --logs run
 ~~~
 
-### Chạy demo trên PowerShell
-
-Trong phiên PowerShell ở ảnh dưới, `python` trỏ tới trình thông dịch của môi trường ảo. Các lệnh phía trên dùng đường dẫn đầy đủ tới trình thông dịch này.
-
-![Tám thành viên tham gia và một thành viên rời nhóm trên PowerShell](BTLec10/verification/powershell.png)
-
-Tám thành viên xác thực tin ở epoch 8. Khi Client_7 rời nhóm, bảy thành viên còn lại xác thực được tin ở epoch 9.
-
 Đối chiếu [nhóm thưa](BTLec10/verification/demo.log) với [nhóm đủ tám thành viên](BTLec10/verification/eight.log). Phiên đủ tám thành viên dùng 5 khối khi một người rời nhóm, do tầng cuối chỉ còn một nhánh nhận khóa.
-
-[Kiểm tra quyền gửi theo vai trò và thời gian](BTLec10/verification/powershell-policy.png)
 
 ### Kiểm thử
 
@@ -88,3 +78,59 @@ Bộ kiểm thử có **65/65 ca đạt**. [Nhật ký kiểm thử](BTLec10/ver
 ### Giới hạn
 
 Đổi khóa và số khối bọc tăng theo O(log N). Phát cùng bản mã qua các kết nối TCP riêng vẫn cần O(N) lượt gửi. Server mất trạng thái khi dừng. Cơ chế khóa cấp trước chưa cung cấp forward secrecy cấp phiên như trong TLS.
+
+### Minh chứng thực nghiệm
+
+Trong ảnh PowerShell, lệnh `python` sử dụng trình thông dịch của môi trường ảo đã cài ở bước trên.
+
+#### Cây đủ tám thành viên
+
+![Nhóm đủ tám thành viên](BTLec10/verification/powershell.png)
+
+**Hình 1.** Tám client xác thực bản tin ở epoch 8. Khi Client_7 rời nhóm, máy chủ phát 5 khối cập nhật cho bảy thành viên còn lại.
+
+![Kiểm tra quyền đọc trước và sau đổi khóa](BTLec10/verification/trace.png)
+
+**Hình 2.** Client_3 không mở được tin trước khi gia nhập. Client_7 không mở được tin sau khi rời nhóm.
+
+#### Đổi khóa trong nhóm thưa
+
+![Khởi tạo cây LKH](BTLec10/Lab10/screenshots/lkh-tree.png)
+
+**Hình 3.** Cây có tám vị trí lá, chiều cao 3. Ba thành viên ban đầu ở các lá 8, 11 và 14.
+
+![Gia nhập nhóm](BTLec10/Lab10/screenshots/join-rekey.png)
+
+**Hình 4.** Client_3 gia nhập ở epoch 4. Ba khối cập nhật khóa được phát và client mới không mở được bản tin cũ.
+
+![Rời nhóm thưa](BTLec10/Lab10/screenshots/leave-rekey.png)
+
+**Hình 5.** Sau khi Client_7 rời nhóm, chỉ một nhánh còn cần nhận khóa. Client_7 thử mở bản tin mới và nhận invalid_tag.
+
+![Xác thực bản tin multicast](BTLec10/Lab10/screenshots/aes-multicast.png)
+
+**Hình 6.** Sau khi đổi khóa, Client_1, Client_3 và Client_4 xác thực thành công bản tin AES-256-GCM ở epoch 5.
+
+#### Chính sách phát tin và phiên bản khóa
+
+![Kiểm tra phiên bản khóa](BTLec10/verification/powershell-policy.png)
+
+**Hình 7.** Client_1 từ chối thông điệp JOIN cũ với lỗi stale_epoch. Phần cuối ghi quyết định theo vai trò và thời gian.
+
+![Quyết định ABAC](BTLec10/Lab10/screenshots/abac.png)
+
+**Hình 8.** Lúc 12:00, Publisher được phát còn Subscriber bị từ chối. Lúc 07:59, Publisher cũng bị từ chối.
+
+![Nhật ký nhóm thưa](BTLec10/Lab10/screenshots/demo-log.png)
+
+**Hình 9.** Phiên chạy ghi lại JOIN, LEAVE, kiểm tra bản tin cũ và quyết định cấp quyền.
+
+#### Các lần kiểm thử trước
+
+![Các ca tích hợp ban đầu](BTLec10/Lab10/screenshots/integration-log.png)
+
+**Hình 10.** Lần chạy trước có 9 ca tích hợp đạt, bao gồm kiểm tra thay đổi thành viên và xử lý bản tin cũ.
+
+![Kết quả của bộ kiểm thử trước](BTLec10/Lab10/screenshots/test-results.png)
+
+**Hình 11.** Ảnh ghi 53 ca đơn vị và 9 ca tích hợp. Bộ hiện hành đã mở rộng lên **65/65 ca đạt** theo [nhật ký mới](BTLec10/verification/tests.log).
