@@ -1,6 +1,6 @@
 # INT1405 · Chương 10 — Secure Group Multicast & ABAC Policy Simulator
 
-[Mã nguồn](BTLec10/Lab10/) · [Thuyết minh Word](BTLec10/reports/Lecture10_Thuyet_Minh_Lab.docx) · [Hướng dẫn chi tiết](BTLec10/README.md) · [Vết demo](BTLec10/verification/eight.log) · [Ảnh chạy](BTLec10/verification/powershell.png)
+[Bài tập lý thuyết](BTLec10/Lect10_BTLyThuyet.docx) · [Mã nguồn](BTLec10/Lab10/) · [Lab Report](BTLec10/reports/Lecture10_Lab_Report.docx) · [Hướng dẫn chi tiết](BTLec10/README.md) · [Vết demo](BTLec10/verification/eight.log) · [Ảnh chạy](BTLec10/verification/powershell.png)
 
 ## A. Thông tin học phần và sinh viên
 
@@ -56,13 +56,17 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -B demo.py --logs run
 ~~~
 
-### Ảnh chụp màn hình khi chạy
+### Chạy demo trên PowerShell
 
-![Kết quả chạy chương 10 trên PowerShell](BTLec10/verification/powershell.png)
+Trong phiên PowerShell ở ảnh dưới, `python` trỏ tới trình thông dịch của môi trường ảo. Các lệnh phía trên dùng đường dẫn đầy đủ tới trình thông dịch này.
+
+![Tám thành viên tham gia và một thành viên rời nhóm trên PowerShell](BTLec10/verification/powershell.png)
 
 Tám thành viên xác thực tin ở epoch 8. Khi Client_7 rời nhóm, bảy thành viên còn lại xác thực được tin ở epoch 9.
 
 Đối chiếu [nhóm thưa](BTLec10/verification/demo.log) với [nhóm đủ tám thành viên](BTLec10/verification/eight.log). Phiên đủ tám thành viên dùng 5 khối khi một người rời nhóm, do tầng cuối chỉ còn một nhánh nhận khóa.
+
+[Kiểm tra quyền gửi theo vai trò và thời gian](BTLec10/verification/powershell-policy.png)
 
 ### Kiểm thử
 

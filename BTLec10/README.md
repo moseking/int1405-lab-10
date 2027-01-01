@@ -2,7 +2,7 @@
 
 **Midterm · Lab 10**
 
-[Thuyết minh theo rubric](reports/Lecture10_Thuyet_Minh_Lab.docx) · [Vết chạy](verification/eight.log) · [Ảnh log](verification/trace.png)
+[Lab Report theo rubric](reports/Lecture10_Lab_Report.docx) · [Vết chạy](verification/eight.log) · [Ảnh PowerShell](verification/powershell.png)
 
 Dùng một Key Server và tám Group Client để kiểm chứng cấp lại khóa khi thành viên thay đổi. Mỗi bản tin nhóm phải được mã hóa bằng khóa gốc hiện hành và chỉ phát khi người gửi thỏa chính sách.
 
@@ -39,4 +39,4 @@ Các ví dụ bên dưới dùng cửa sổ PowerShell mới tại thư mục đ
 [Hướng dẫn Lab 10](Lab10/README.md) trình bày cấu trúc, cách cài đặt trên Windows, chạy server, các client, demo và hai bộ kiểm thử. Các lệnh chạy từ Lab10.
 
 - [Lý thuyết](Lecture10_LyThuyet.docx), [bài giải](Lect10_BTLyThuyet.docx) và [bản đồ kiến thức](Lecture10_Knowledge_Map.md).
-- [Thuyết minh Lab](reports/Lecture10_Thuyet_Minh_Lab.docx), [log](Lab10/logs/) và [ảnh minh chứng](Lab10/screenshots/).
+- [Lab Report](reports/Lecture10_Lab_Report.docx), [log](Lab10/logs/) và [ảnh minh chứng](Lab10/screenshots/).

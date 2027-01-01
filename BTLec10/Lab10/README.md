@@ -33,7 +33,7 @@ Client_1 là Publisher. Các danh tính mẫu còn lại là Subscriber. config.
 
 ## Demo đủ tám client
 
-Chạy `.\.venv\Scripts\python.exe -B demo_full.py`. Đối chiếu [log đủ 8 client](../verification/eight.log) với [thuyết minh](../reports/Lecture10_Thuyet_Minh_Lab.docx). KeyManager dùng plan và apply_path trong vùng khóa của server. Mỗi lần chỉ thay các nút trên đường đến gốc. API snapshot độc lập vẫn sao chép cây để bảo toàn phiên bản cũ cho người gọi. Số khối và số nút cập nhật là O(log N), phát tới N kết nối riêng có chi phí O(N).
+Chạy `.\.venv\Scripts\python.exe -B demo_full.py`. Đối chiếu [log đủ 8 client](../verification/eight.log) với [Lab Report](../reports/Lecture10_Lab_Report.docx). KeyManager dùng plan và apply_path trong vùng khóa của server. Mỗi lần chỉ thay các nút trên đường đến gốc. API snapshot độc lập vẫn sao chép cây để bảo toàn phiên bản cũ cho người gọi. Số khối và số nút cập nhật là O(log N), phát tới N kết nối riêng có chi phí O(N).
 
 - [x] Client_3 nhận đường khóa mới, đọc tin cũ gặp invalid_tag.
 - [x] Cả tám client xác thực được tin ở epoch 8.
