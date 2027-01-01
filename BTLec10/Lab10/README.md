@@ -114,7 +114,7 @@ Chạy toàn bộ 55 ca đơn vị và 10 ca tích hợp bằng lệnh dưới �
 .\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
 ~~~
 
-[Log hiện hành](../verification/tests.log) ghi 65/65 đạt. Các tệp logs/unit-tests.log và logs/integration-tests.log ghi lần chạy trước khi bổ sung test_full.py.
+[Nhật ký toàn bộ](../verification/tests.log) ghi nhận 65/65 ca đạt. Hai nhóm gồm [55 ca đơn vị](logs/unit-tests.log) và [10 ca tích hợp](logs/integration-tests.log). Trong test_full.py, hai ca của PathTests thuộc nhóm đơn vị và ca chạy tám client của FullIntegrationTests thuộc nhóm tích hợp.
 
 ## Đối chiếu kỹ thuật
 

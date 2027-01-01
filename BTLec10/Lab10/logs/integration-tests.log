@@ -1,3 +1,6 @@
+2027-01-01T09:41:58+07:00 | Windows-11 | Python 3.12.16 | BTLec10\Lab10
+python -B -m unittest discover -s tests -v -k IntegrationTests
+test_eight_clients (test_full.FullIntegrationTests.test_eight_clients) ... ok
 test_concurrent_join_leave_and_disconnect_keep_one_epoch_order (test_integration.GroupIntegrationTests.test_concurrent_join_leave_and_disconnect_keep_one_epoch_order) ... ok
 test_identity_and_role_cannot_be_self_asserted (test_integration.GroupIntegrationTests.test_identity_and_role_cannot_be_self_asserted) ... ok
 test_live_join_leave_multicast_and_old_epoch (test_integration.GroupIntegrationTests.test_live_join_leave_multicast_and_old_epoch) ... ok
@@ -9,6 +12,6 @@ test_tcp_rejects_bad_frame_and_keeps_serving (test_integration.GroupIntegrationT
 test_wrong_secret_and_duplicate_connected_identity_are_rejected (test_integration.GroupIntegrationTests.test_wrong_secret_and_duplicate_connected_identity_are_rejected) ... ok
 
 ----------------------------------------------------------------------
-Ran 9 tests in 26.433s
+Ran 10 tests in 13.528s
 
 OK

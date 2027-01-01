@@ -1,4 +1,4 @@
-2026-12-28T17:48:27+07:00 | Windows-11-10.0.26300-SP0 | Python 3.12.16 | BTLec10\Lab10
+2027-01-01T09:42:12+07:00 | Windows-11 | Python 3.12.16 | BTLec10\Lab10
 python -B -m unittest discover -s tests -v
 test_invalid_time_rejected (test_abac.ABACTests.test_invalid_time_rejected) ... ok
 test_missing_attributes_deny (test_abac.ABACTests.test_missing_attributes_deny) ... ok
@@ -67,6 +67,6 @@ test_partial_reads_and_two_frames (test_protocol.ProtocolTests.test_partial_read
 test_partial_write_finishes_full_frame (test_protocol.ProtocolTests.test_partial_write_finishes_full_frame) ... ok
 
 ----------------------------------------------------------------------
-Ran 65 tests in 11.231s
+Ran 65 tests in 13.753s
 
 OK

@@ -125,12 +125,12 @@ Trong ảnh PowerShell, lệnh `python` sử dụng trình thông dịch của m
 
 **Hình 9.** Phiên chạy ghi lại JOIN, LEAVE, kiểm tra bản tin cũ và quyết định cấp quyền.
 
-#### Các lần kiểm thử trước
+#### Kết quả kiểm thử
 
-![Các ca tích hợp ban đầu](BTLec10/Lab10/screenshots/integration-log.png)
+![Chi tiết 10 ca kiểm thử tích hợp](BTLec10/Lab10/screenshots/integration-log.png)
 
-**Hình 10.** Lần chạy trước có 9 ca tích hợp đạt, bao gồm kiểm tra thay đổi thành viên và xử lý bản tin cũ.
+**Hình 10.** Cả [10 ca tích hợp](BTLec10/Lab10/logs/integration-tests.log) đều đạt, bao gồm ca chạy đủ tám client, đổi khóa khi thành viên ra vào nhóm và kiểm tra quyền phát tin theo giờ.
 
-![Kết quả của bộ kiểm thử trước](BTLec10/Lab10/screenshots/test-results.png)
+![Kết quả hai nhóm kiểm thử và lần chạy toàn bộ](BTLec10/Lab10/screenshots/test-results.png)
 
-**Hình 11.** Ảnh ghi 53 ca đơn vị và 9 ca tích hợp. Bộ hiện hành đã mở rộng lên **65/65 ca đạt** theo [nhật ký mới](BTLec10/verification/tests.log).
+**Hình 11.** Bộ kiểm thử gồm [55 ca đơn vị](BTLec10/Lab10/logs/unit-tests.log) và 10 ca tích hợp. [Lần chạy toàn bộ](BTLec10/verification/tests.log) xác nhận **65/65 ca đạt**, không có ca lỗi hoặc bỏ qua.
